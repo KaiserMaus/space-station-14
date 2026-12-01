@@ -1494,8 +1494,6 @@
       types:
         Blunt: 5
         Structural: 5
-  - type: TimedDespawn
-    lifetime: 0.22 # roughly 5.5 tiles
   - type: GatheringProjectile
     chance: 0.5
   - type: StaminaDamageOnCollide
@@ -1509,8 +1507,8 @@
   - type: Projectile
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 9
+        Structural: 9
   - type: GatheringProjectile
     chance: 0.2
   - type: StaminaDamageOnCollide
@@ -1529,41 +1527,17 @@
     spread: 20
 
 - type: entity
-  id: BulletKineticSub
-  name: small kinetic bolt
-  parent: BaseBullet
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Reflective
-    reflective:
-    - NonEnergy
-  - type: Sprite
-    noRot: false
-    sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
-    layers:
-    - state: chronobolt
-      shader: unshaded
-  - type: Projectile
-    impactEffect: BulletImpactEffectKinetic
-    damage:
-      types:
-        Blunt: 10
-        Structural: 15
-  - type: TimedDespawn
-    lifetime: 0.275
-  - type: GatheringProjectile
-    chance: 0.5
-
-- type: entity
   id: BulletKineticChain
-  parent: BulletKineticSub
+  parent: BulletKineticWeak
   categories: [ HideSpawnMenu ]
   components:
+  - type: Sprite
+    scale: 0.9,0.9
   - type: Projectile
     damage:
       types:
-        Blunt: 10
-        Structural: 10
+        Blunt: 9
+        Structural: 9
   - type: TimedDespawn
     lifetime: 0.5
 

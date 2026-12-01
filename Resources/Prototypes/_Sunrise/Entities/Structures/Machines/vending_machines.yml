@@ -251,6 +251,7 @@
     categories:
     - MiningEquipment
     - MiningTicketTools
+    - SalvageWeapons
     - MiningMech
     - MiningTicketConsumeables
     currencyWhitelist:

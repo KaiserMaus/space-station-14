@@ -1,6 +1,4 @@
-ent-WeaponSPKA = СПКА
+ent-WeaponProtoKineticCarbine = протокинетический карабин
     .desc = Стреляет очередью слабых кинетических снарядов на малом расстоянии.
-ent-WeaponRegulator = Регулятор
-    .desc = Конкурент инструмента оценки, разработанный Vulkan Industries.
-ent-WeaponChainAccelerator = Цепной ускоритель
+ent-WeaponProtoKineticChainAccelerator = протокинетический цепной ускоритель
     .desc = Стреляет потоком слабых кинетических снарядов на малом расстоянии.

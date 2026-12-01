@@ -1,5 +1,5 @@
 # Shared ticket-vendor items priced in mining tickets
-# categories: MiningTicketTools, MiningTicketConsumeables
+# categories: MiningTicketTools, SalvageWeapons, MiningTicketConsumeables
 
 - type: listing
   id: MiningCurrencyVendorMiningBinoculars
@@ -22,6 +22,14 @@
   conditions:
   - !type:ListingLimitedStockCondition
     stock: 3
+
+- type: listing
+  id: MiningCurrencyVendorSalvageWeaponFlareGun
+  productEntity: WeaponFlareGun
+  cost:
+    MiningTicket: 30
+  categories:
+  - SalvageWeapons
 
 - type: listing
   id: MiningCurrencyVendorMiningMassScanner
@@ -177,7 +185,7 @@
   cost:
     MiningTicket: 525
   categories:
-  - MiningTicketTools
+  - SalvageWeapons
   conditions:
   - !type:ListingLimitedStockCondition
     stock: 2
@@ -192,36 +200,25 @@
 
 - type: listing
   id: MiningCurrencyVendorSalvagePKAUpgradeDamage
-  productEntity: PKAUpgradeDamage
+  productEntity: SunrisePKAUpgradeDamageAdv
   cost:
     MiningTicket: 200
   categories:
   - MiningTicketTools
   conditions:
   - !type:ListingLimitedStockCondition
-    stock: 5
-
-- type: listing
-  id: MiningCurrencyVendorSalvagePKAUpgradeRange
-  productEntity: PKAUpgradeRange
-  cost:
-    MiningTicket: 200
-  categories:
-  - MiningTicketTools
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 5
+    stock: 3
 
 - type: listing
   id: MiningCurrencyVendorSalvagePKAUpgradeFireRate
-  productEntity: PKAUpgradeFireRate
+  productEntity: SunrisePKAUpgradeFireRateAdv
   cost:
     MiningTicket: 200
   categories:
   - MiningTicketTools
   conditions:
   - !type:ListingLimitedStockCondition
-    stock: 5
+    stock: 3
 
 - type: listing
   id: MiningCurrencyVendorSalvageFloodlight
@@ -232,56 +229,20 @@
   - MiningTicketTools
 
 - type: listing
-  id: MiningCurrencyVendorSalvageWeaponFlareGun
-  productEntity: WeaponFlareGun
-  cost:
-    MiningTicket: 30
-  categories:
-  - MiningTicketTools
-
-- type: listing
   id: MiningCurrencyVendorSalvageWeaponProtoKineticAccelerator
   productEntity: WeaponProtoKineticAccelerator
   cost:
-    MiningTicket: 60
+    MiningTicket: 50
   categories:
-  - MiningTicketTools
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 5
-
-- type: listing
-  id: MiningCurrencyVendorSalvageWeaponProtoKineticShotgun
-  productEntity: WeaponProtoKineticShotgun
-  cost:
-    MiningTicket: 175
-  categories:
-  - MiningTicketTools
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 3
+  - SalvageWeapons
 
 - type: listing
   id: MiningCurrencyVendorSalvageWeaponProtoKineticRepeater
   productEntity: WeaponProtoKineticRepeater
   cost:
-    MiningTicket: 125
+    MiningTicket: 75
   categories:
-  - MiningTicketTools
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 3
-
-- type: listing
-  id: MiningCurrencyVendorSalvageWeaponProtoKineticHeavy
-  productEntity: WeaponProtoKineticHeavy
-  cost:
-    MiningTicket: 600
-  categories:
-  - MiningTicketTools
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 2
+  - SalvageWeapons
 
 - type: listing
   id: MiningCurrencyVendorSalvageBoxFlare
