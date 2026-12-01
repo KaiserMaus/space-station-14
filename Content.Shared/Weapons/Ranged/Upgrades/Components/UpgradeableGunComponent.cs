@@ -1,6 +1,10 @@
+using Content.Shared.DoAfter;
+using Content.Shared.Tools;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization;
 
 namespace Content.Shared.Weapons.Ranged.Upgrades.Components;
 
@@ -33,4 +37,15 @@ public sealed partial class UpgradeableGunComponent : Component
     /// </summary>
     [DataField]
     public int MaxUpgradeCount = 3; // Sunrise-edit
+
+    // Sunrise added start - снимаем установленный модификатор ПКА отвёрткой.
+    [DataField]
+    public ProtoId<ToolQualityPrototype> RemovalToolQuality = "Screwing";
+
+    [DataField]
+    public float RemovalTime = 1f;
+    // Sunrise added end
 }
+
+[Serializable, NetSerializable]
+public sealed partial class GunUpgradeRemovalDoAfterEvent : SimpleDoAfterEvent;
