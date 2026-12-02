@@ -1,0 +1,69 @@
+- type: salvageFaction
+  id: OutbreakXenos
+  desc: salvage-faction-xenos
+  entries:
+    - proto: MobXeno
+    - proto: MobXenoDrone
+      cost: 4
+    - proto: MobXenoPraetorian
+      cost: 10
+      prob: 0.3
+    - proto: MobXenoQueen
+      cost: 20
+      prob: 0.1
+    - proto: MobXenoRavager
+      cost: 10
+    - proto: MobXenoRouny
+      cost: 6
+      prob: 0.2
+    - proto: MobXenoSpitter
+      cost: 2
+    - proto: WeaponTurretXeno
+      prob: 0.2
+      cost: 2
+  dungeonExclusive: true
+  difficulties: [ Easy, Moderate, Challenging ]
+  configs:
+    DefenseStructure: WeaponTurretSyndicate
+
+- type: salvageFaction
+  id: OutbreakArgocyte
+  desc: salvage-faction-argocyte
+  entries:
+    - proto: MobArgocyteSkitter
+      cost: 5
+      prob: 0.75
+    - proto: MobArgocyteHarvester
+      cost: 5
+      prob: 0.75
+    - proto: MobArgocyteLeviathing
+      cost: 300
+    - proto: MobArgocyteSwiper
+      cost: 10
+      prob: 0.75
+    - proto: MobArgocyteCrawler
+      cost: 10
+      prob: 0.75
+    - proto: MobArgocyteGlider
+      cost: 4
+      prob: 0.75
+    - proto: MobArgocytePouncer
+      cost: 4
+      prob: 0.75
+    - proto: MobArgocyteMolder
+      cost: 3
+      prob: 0.75
+    - proto: MobArgocyteEnforcer
+      cost: 40
+  dungeonExclusive: true
+  difficulties: [ Easy, Moderate, Challenging ]
+  configs:
+    Megafauna: MobArgocyteLeviathing
+
+# Critter
+
+# Space Critter
+
+# Abandoned
+
+# Hive

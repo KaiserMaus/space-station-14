@@ -1,0 +1,41 @@
+- type: entity
+  parent: PosterBase
+  id: PosterLegitAndromedaBitters
+  name: "Andromeda Bitters"
+  description: "Hits like a bitch and might make you cry."
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Wallmounts/posters/andromeda_bitters.rsi
+    state: andromeda_bitters_tg
+
+- type: entity
+  parent: PosterBase
+  id: PosterPrisonAccident
+  name: "Days Since Last Accident"
+  description: "It has never hit double digits."
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Wallmounts/posters/accident.rsi
+    state: accident_tg
+
+- type: entity
+  parent: PosterBase
+  id: PosterPrisonAlien
+  name: "Beware: Hostile Aliens"
+  description: "It warns of alien creatures that latch onto your head and eat your brain."
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Wallmounts/posters/alien.rsi
+    state: alien_tg
+
+- type: entity
+  parent: PosterBase
+  id: PosterPrisonUgly
+  name: "Ugly"
+  description: "It leers from the shadows, fearful of the light."
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Wallmounts/posters/ugly.rsi
+    state: ugly_f19
+
+# Wide Signs

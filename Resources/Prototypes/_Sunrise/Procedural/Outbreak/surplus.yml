@@ -1,0 +1,390 @@
+- type: entity
+  parent: CrateBaseSecure
+  suffix: Salvage, Secure
+  id: CrateSalvageContrabandStorageSecure
+  name: salvage storage crate
+  description: A salvage access locked crate for storing contraband.
+  components:
+  - type: Icon
+    sprite: _Starlight/Structures/Storage/Crates/salvagecontra_secure.rsi
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/Crates/salvagecontra_secure.rsi
+  - type: AccessReader
+    access: [["Salvage"]]
+
+- type: entity
+  parent: CrateSalvageContrabandStorageSecure
+  id: CrateITGMedicalSurplus
+  name: ITG Medical Surplus Crate
+  description: A box containing medical supplies from the back of an ITG warehouse
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: MedicalSurplusMedkitEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusMedkitEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusChemsEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusChemsEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusGiftsEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusGiftsEntityTable
+        - !type:NestedSelector
+          tableId: MedicalSurplusProductionEntityTable
+
+- type: entityTable
+  id: MedicalSurplusMedkitEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: MedkitAdvancedFilled
+      weight: 0.5
+    - id: MedkitFilled
+      weight: 1
+    - id: MedkitCombatFilled
+      weight: 0.25
+    - id: MedkitToxin
+      weight: 0.5
+    - id: MedkitRadiation
+      weight: .25
+    - id: MedkitBurn
+      weight: 0.5
+
+- type: entityTable
+  id: MedicalSurplusChemsEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: JugTrico
+      weight: 0.5
+    - id: JugDexPlusSaline
+      weight: 0.5
+    - id: JugDylovene
+      weight: 1
+    - id: JugPuncturase
+      weight: 1
+    - id: JugBicaridine
+      weight: 1
+    - id: JugDermaline
+      weight: 1
+    - id: JugDexalinPlus
+      weight: 0.5
+    - id: JugHyronalin
+      weight: 1
+    - id: JugSaline
+      weight: 1
+    - id: JugWeldingFuel
+      weight: 0.5
+    # TODO: Перенести прототип JugAmoxla.
+    # - id: JugAmoxla
+    # weight: 0.5
+    # TODO: Перенести прототип JugSigynate.
+    # - id: JugSigynate
+    # weight: 0.25
+    - id: ChemistryBottleOmnizine
+      weight: 0.5
+    - id: OpporozidoneBeakerLarge
+      weight: 0.1
+    # TODO: Перенести прототип NecrosolBeakerLarge.
+    # - id: NecrosolBeakerLarge
+    # weight: 0.1
+
+- type: entityTable
+  id: MedicalSurplusGiftsEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: CigPackSyndicate
+      weight: 1
+    - id: JetInjector
+      weight: 0.5
+    - id: ChemistryBottleEpinephrine
+      weight: 1
+    - id: BruteAutoInjector
+      weight: 0.5
+    - id: BurnAutoInjector
+      weight: 0.5
+    - id: EmergencyMedipen
+      amount: 3
+      weight: 1
+    - id: CombatMedipen
+      amount: 3
+      weight: 0.25
+    - id: DefibrillatorCompact
+      weight: 0.5
+    - id: ClothingEyesGlassesChemical
+      weight: 1
+    - id: GoldenJug
+      weight: 0.5
+    - id: LauncherSyringe
+      weight: 0.5
+    - id: CryostasisBeaker
+      weight: 0.5
+    - id: AdvancedJetInjector
+      weight: 1
+    - id: CrateChemistryP
+      weight: 1
+    - id: CrateChemistryS
+      weight: 1
+    - id: CrateChemistryD
+      weight: 1
+    - id: AmbrosiaDeusSeeds
+      weight: 1
+
+- type: entityTable
+  id: MedicalSurplusProductionEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: ChemDispenserFlatpack
+      weight: 1
+    # TODO: Перенести прототип ChemMaster1000Flatpack.
+    # - id: ChemMaster1000Flatpack
+    # weight: 0.7
+    - id: ChemMaster4000Flatpack
+      weight: 0.3
+    # TODO: Перенести прототип RPLD.
+    # - id: RPLD
+    # weight: 0.5
+    # TODO: Перенести прототип GasCondenserFlatpack.
+    # - id: GasCondenserFlatpack
+    # weight: 0.15
+    - id: GoldenBeaker
+      weight: 0.2
+    - id: SilverBeaker
+      weight: 0.4
+    - id: KitchenReagentGrinderFlatpack
+      weight: 0.5
+
+- type: entity
+  parent: CrateSalvageContrabandStorageSecure
+  id: CrateITGSurplus
+  name: ITG Surplus Trading Crate
+  description: A box containing good from the back of an ITG warehouse, meant to be pawned off to station side shmucks
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: FunSurplusEntityTable
+        - !type:NestedSelector
+          tableId: FunSurplusEntityTable
+        - !type:NestedSelector
+          tableId: FunSurplusEntityTable
+        - !type:NestedSelector
+          tableId: FunSurplusEntityTable
+
+- type: entityTable
+  id: FunSurplusEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: BZCanister
+      weight: 1
+    - id: TritiumCanister
+      weight: 1
+    # TODO: Перенести прототип ZXACanister.
+    # - id: ZXACanister
+    # weight: 1
+    - id: LiquidOxygenCanister
+      weight: 1
+    - id: RCDAmmo
+      amount: 3
+      weight: 1
+    - id: PowerDrill
+      weight: 1
+    - id: MetalFoamGrenade
+      amount: 3
+      weight: 1
+    # TODO: Перенести прототип ElectrolyzerMachineCircuitboard.
+    # - id: ElectrolyzerMachineCircuitboard
+    # weight: 1
+    - id: HoloprojectorField
+      weight: 1
+    - id: ClothingHandsGlovesCombat
+      amount: 1
+      weight: 1
+    - id: TrackingImplant
+      amount: 3
+      weight: 1
+    - id: GrenadeStinger
+      amount: 1
+      weight: 1
+    - id: GrenadeFlashBang
+      amount: 1
+      weight: 1
+    - id: ClothingUniformJumpskirtPrisoner
+      amount: 3
+      weight: 1
+    - id: ClothingUniformJumpsuitPrisoner
+      amount: 3
+      weight: 1
+    - id: ClothingHeadHelmetJustice
+      amount: 1
+      weight: 1
+    - id: BoxTearGas
+      weight: 1
+    - id: CowCube
+      amount: 3
+      weight: 1
+    - id: GoatCube
+      amount: 3
+      weight: 1
+    - id: ReagentContainerFlour
+      amount: 3
+      weight: 1
+    - id: AssortedForgeParts
+      weight: 1
+    - id: AdvMopItem
+      weight: 1
+    # TODO: Перенести прототип CrayonMagic.
+    # - id: CrayonMagic
+    # weight: 1
+    - id: MegaSprayBottle
+      weight: 1
+    - id: ClothingBackpackWaterTank
+      weight: 1
+    - id: SuperSynthesizerInstrument
+      weight: 1
+    # TODO: Перенести прототип CrateRadioHostVinyls.
+    # - id: CrateRadioHostVinyls
+    # weight: 1
+    - id: WeaponSprayNozzle
+      weight: 1
+    # TODO: Перенести прототип WeaponLauncherChonoLoke.
+    # - id: WeaponLauncherChonoLoke
+    # weight: 1
+    # TODO: Перенести прототип MakeshiftID.
+    # - id: MakeshiftID
+    # weight: 1
+    # TODO: Перенести прототип BluespaceCrystal1.
+    # - id: BluespaceCrystal1
+    # amount: 1
+    # weight: 1
+    - id: Claymore
+      weight: 1
+    - id: ClothingBackpackSyndicate
+      weight: 1
+    - id: CigPackSyndicate
+      amount: 2
+      weight: 1
+    - id: OrganVoxLiver
+      amount: 5
+      weight: 1
+    # TODO: Перенести прототип OrganShadekinCore.
+    # - id: OrganShadekinCore
+    # weight: 1
+    - id: PyrottonBol
+      amount: 10
+      weight: 1
+    - id: WeaponPistolCHIMP
+      weight: 1
+    - id: FoodMeatDragon
+      weight: 1
+    # TODO: Перенести прототип WeaponTurretPointDefenseMachineCircuitboard.
+    # - id: WeaponTurretPointDefenseMachineCircuitboard
+    # amount: 2
+    # weight: 1
+    # TODO: Перенести прототип WeaponSPKA.
+    # - id: WeaponSPKA
+    # weight: 1
+    - id: PKAUpgradeDamage
+      amount: 2
+      weight: 1
+    - id: StrangePill
+      amount: 10
+      weight: 1
+    - id: FoodBoxPizzaFilled
+      weight: 1
+    - id: FoodBoxDonut
+      weight: 1
+    - id: OreProcessorIndustrialMachineCircuitboard
+      weight: 1
+    - id: CargoTelepadMachineCircuitboard
+      weight: 1
+    - id: ShuttleGunKineticCircuitboard
+      weight: 1
+    - id: WeaponParticleDecelerator
+      weight: .75
+    - id: FoolboxFilled
+      weight: .75
+    - id: WeaponPistolFlintlock
+      weight: .75
+    - id: CorporateCircuitBoard
+      weight: .5
+    # TODO: Перенести прототип WeaponLauncherPeacekeeper.
+    # - id: WeaponLauncherPeacekeeper
+    # weight: .75
+    # TODO: Перенести прототип ClothingUniformJumpskirtFormalITG.
+    # - id: ClothingUniformJumpskirtFormalITG
+    # weight: .75
+    # TODO: Перенести прототип ClothingUniformJumpsuitITGFormal.
+    # - id: ClothingUniformJumpsuitITGFormal
+    # weight: .75
+    - id: WeaponForceGun
+      weight: .5
+    - id: WeaponTetherGun
+      weight: .5
+    - id: DeviceQuantumSpinInverter
+      amount: 2
+      weight: .5
+    - id: MechVim
+      weight: .5
+    - id: CrateITGMedicalSurplus
+      weight: .5
+    # TODO: Перенести прототип WeaponShotgunCombat.
+    # - id: WeaponShotgunCombat
+    # weight: .5
+    - id: WeaponShotgunCycler
+      weight: .5
+    - id: BoxShotgunIncendiary
+      weight: .4
+    - id: CannonBall
+      amount: 10
+      weight: .25
+    - id: PowerCellMicroreactor
+      weight: .25
+    - id: CrateCargoGambling
+      weight: .25
+    - id: CrateITGSurplus
+      weight: .25
+    - id: OreBagOfHolding
+      weight: .25
+    - id: SyndicatePersonalAI
+      weight: .15
+    - id: Intellicard
+      weight: .15
+    - id: CrateStationAiCore
+      weight: .15
+    - id: AmmoTechFabCircuitboard
+      weight: .15
+    # TODO: Перенести прототип ShuttleWeaponsConsoleCircuitboard.
+    # - id: ShuttleWeaponsConsoleCircuitboard
+    # weight: .15
+    - id: ShuttleGunPerforatorCircuitboard
+      weight: .15
+    - id: ClothingMaskNinja
+      weight: .15
+    # TODO: Перенести прототип ClothingOuterHardsuitITGLossPrevention.
+    # - id: ClothingOuterHardsuitITGLossPrevention
+    # weight: .15
+    - id: Pizzabomb
+      weight: .1
+    - id: PinpointerUniversal
+      weight: .1
+    - id: MobGorillaRampaging
+      weight: .1
+    # TODO: Перенести прототип DroneRogue.
+    # - id: DroneRogue
+    # weight: .1
+    - id: WeaponLauncherPirateCannon
+      weight: .1
+    - id: MobCobraSpace
+      weight: .1
+    - id: MobCarpHolo
+      weight: .1
+    # TODO: Перенести прототип BluespaceCrystal.
+    # - id: BluespaceCrystal
+    # amount: 5
+    # weight: .05

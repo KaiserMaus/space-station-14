@@ -1,0 +1,48 @@
+- type: entity
+  name: golden jug
+  parent: [SolutionHuge, Jug]
+  description: Used to contain a titanic amount of chemicals or solutions.
+  id: GoldenJug
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Specific/Chemistry/goldenjug.rsi
+  - type: Item
+    sprite: _Starlight/Objects/Specific/Chemistry/goldenjug.rsi
+    size: Normal
+    shape:
+    - 0,0,3,1
+  - type: PhysicalComposition
+    materialComposition:
+      Gold: 13
+
+- type: entity
+  name: silver beaker
+  parent: LargeBeaker
+  description: Used to contain a huge amount of chemicals and solutions.
+  id: SilverBeaker
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Specific/Chemistry/silverbeaker.rsi
+    layers:
+      - state: beaker
+      - state: beaker1
+        map: ["enum.SolutionContainerLayers.Fill"]
+        visible: false
+  - type: Item
+    sprite: _Starlight/Objects/Specific/Chemistry/silverbeaker.rsi
+  - type: Spillable
+    solution: beaker
+  - type: StaticPrice
+    price: 10
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+  - type: SolutionContainerVisuals
+    maxFillLevels: 6
+    fillBaseName: beaker
+    inHandsMaxFillLevels: 3
+    inHandsFillBaseName: -fill-
+  - type: Solution
+    id: beaker
+    solution:
+      maxVol: 180

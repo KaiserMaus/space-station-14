@@ -1,0 +1,13 @@
+- type: entity
+  parent: LargeBeaker
+  id: OpporozidoneBeakerLarge
+  suffix: opporozidone
+  components:
+  - type: Label
+    localizedLabel: reagent-name-opporozidone
+  - type: Solution
+    id: beaker
+    solution:
+      reagents:
+      - ReagentId: Opporozidone
+        Quantity: 120

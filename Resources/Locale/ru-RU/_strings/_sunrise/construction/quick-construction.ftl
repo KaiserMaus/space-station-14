@@ -13,3 +13,7 @@ quickconstruction-category-reinforced-uranium-glass = армированное �
 quickconstruction-category-plasma-glass = плазменное стекло
 quickconstruction-category-reinforced-plasma-glass = армированное плазменное стекло
 quickconstruction-category-clockwork-glass = часовое стекло
+
+quickconstruction-category-plasteel = пласталь
+quickconstruction-category-wood = дерево
+quickconstruction-category-sandbag = мешки с песком

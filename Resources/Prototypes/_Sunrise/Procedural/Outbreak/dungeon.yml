@@ -1,0 +1,130 @@
+- type: dungeonConfig
+  id: Outbreak
+  layers:
+  - !type:PrefabDunGen
+    roomWhitelist:
+      tags:
+      - Outbreak
+    presets:
+    - Bucket
+    - Wow
+    - SpaceShip
+    - Tall
+
+  - !type:CorridorDunGen
+    width: 3
+    tile: FloorSteel
+
+  - !type:DungeonEntranceDunGen
+    count: 3
+    tile: FloorSteel
+    contents: SovietDungeonEntrance
+
+  - !type:RoomEntranceDunGen
+    tile: FloorSteel
+    contents: SovietDungeonRoomEntrance
+
+  - !type:EntranceFlankDunGen
+    tile: FloorSteel
+    contents: OutbreakDungeonWindow
+
+  - !type:WallMountDunGen
+    tile: FloorSteel
+    contents: OutbreakDungeonWalls
+
+  - !type:BoundaryWallDunGen
+    tile: FloorSteel
+    wall: WallSolid
+    cornerWall: WallReinforced
+
+  - !type:AutoCablingDunGen
+    entity: CableApcExtension
+
+  - !type:CornerClutterDunGen
+    contents: BaseClutter
+
+  - !type:CorridorDecalSkirtingDunGen
+    cardinalDecals:
+      South: BrickTileWhiteLineS
+      East: BrickTileWhiteLineE
+      North: BrickTileWhiteLineN
+      West: BrickTileWhiteLineW
+    cornerDecals:
+      SouthEast: BrickTileWhiteCornerSe
+      SouthWest: BrickTileWhiteCornerSw
+      NorthEast: BrickTileWhiteCornerNe
+      NorthWest: BrickTileWhiteCornerNw
+    pocketDecals:
+      SouthWest: BrickTileWhiteInnerSw
+      SouthEast: BrickTileWhiteInnerSe
+      NorthWest: BrickTileWhiteInnerNw
+      NorthEast: BrickTileWhiteInnerNe
+
+  - !type:CorridorClutterDunGen
+    contents: OutbreakCorridors
+    chance: 0.6
+
+- type: entityTable
+  id: OutbreakDungeonEntrance
+  table: !type:GroupSelector
+    children:
+    - id: CableApcExtension
+    - id: Airlock
+
+- type: entityTable
+  id: OutbreakDungeonRoomEntrance
+  table: !type:GroupSelector
+    children:
+    - id: CableApcExtension
+    - id: Airlock
+
+- type: entityTable
+  id: OutbreakDungeonWalls
+  table: !type:GroupSelector
+    children:
+    # Posters
+    - id: PosterLegitDoNotCauseCancer
+    - id: PosterPrisonAlien
+    - id: PosterPrisonUgly
+    - id: PosterPrisonAccident
+    - id: PosterLegitAndromedaBitters
+
+- type: entityTable
+  id: OutbreakDungeonWindow
+  table: !type:GroupSelector
+    children:
+    - id: CableApcExtension
+    - id: WallSolidRust
+    - id: PoweredSmallLight
+
+- type: entityTable
+  id: OutbreakCorridors
+  table: !type:GroupSelector
+    children:
+    # Posters
+    - id: GenericTank
+      weight: .5
+    - id: ClosetRadiationSuitFilled
+      weight: .25
+    - id: ClosetRadiationSuit
+      weight: .25
+    - id: DecalSpawnerGraffiti
+    - id: RandomSpawner
+    - id: MaintenancePlantSpawner
+    - id: MaintenanceWeaponSpawner
+      weight: .5
+    - id: MaintenanceToolSpawner
+      weight: .5
+    - id: LootSpawnerMedicalMinor
+      weight: .5
+    - id: LootSpawnerMaterialsSupplementary
+    - id: SalvageSpawnerScrapValuable
+      weight: .5
+    - id: BaseBarrelChemRadioactiveFilledUranium
+      weight: .5
+    - id: PuddleBlood
+      weight: 4
+    - id: PuddleVomit
+    - id: SpawnMobCockroach
+      weight: .5
+    - id: RandomSpawner

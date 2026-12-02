@@ -13,3 +13,7 @@ quickconstruction-category-reinforced-uranium-glass = reinforced uranium glass
 quickconstruction-category-plasma-glass = plasma glass
 quickconstruction-category-reinforced-plasma-glass = reinforced plasma glass
 quickconstruction-category-clockwork-glass = clockwork glass
+
+quickconstruction-category-plasteel = plasteel
+quickconstruction-category-wood = wood
+quickconstruction-category-sandbag = sandbags

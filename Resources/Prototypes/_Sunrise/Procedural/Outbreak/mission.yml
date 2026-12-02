@@ -1,0 +1,34 @@
+- type: salvageDungeonMod
+  id: Outbreak
+  desc: salvage-dungeon-mod-outbreak
+  proto: Outbreak
+  biomes: [ Grasslands ]
+  difficulties: [ Easy, Moderate, Challenging ]
+  factions: [ OutbreakXenos, OutbreakArgocyte ]
+  factionDifficultyOverrides:
+    OutbreakXenos:
+      Easy:
+        lootPrototype: SalvageLootXenosEasy
+        lootBudget: 15
+        mobBudget: 15
+      Moderate:
+        lootPrototype: SalvageLootXenosMedium
+        lootBudget: 45
+        mobBudget: 40
+      Challenging:
+        lootPrototype: SalvageLootXenosHard
+        lootBudget: 65
+        mobBudget: 90
+    OutbreakArgocyte:
+      Easy:
+        lootPrototype: SalvageLootArgocyteEasy
+        lootBudget: 70
+        mobBudget: 70
+      Moderate:
+        lootPrototype: SalvageLootArgocyteMedium
+        lootBudget: 100
+        mobBudget: 120
+      Challenging:
+        lootPrototype: SalvageLootArgocyteHard
+        lootBudget: 150
+        mobBudget: 400

@@ -1,0 +1,136 @@
+- type: entity
+  id: BaseOutbreakShippingContainer
+  name: shipping container
+  description: Reinforced steel frames meant to survive being thrown around by lazy Cargo Technicians who forged their crane licenses.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: SpriteFade
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    drawdepth: Overdoors
+    state: shipping_container
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.45,-0.6,1.45,0.6"
+        density: 1000
+        mask:
+        - FullTileMask
+        layer:
+        - GlassLayer
+  - type: Storage
+    maxItemSize: Huge
+    grid:
+    - 0,0,9,6
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        path: /Audio/Effects/metal_slam4.ogg
+        params:
+          variation: 0.05
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 400
+      behaviors:
+        - !type:DoActsBehavior
+          acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: -5
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 5
+            max: 8
+  - type: Tag
+    tags:
+      - Structure
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerBloodRed
+  name: shipping container
+  description: Reinforced steel frames meant to survive being thrown around by explosions in the middle of a battle.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: bloodred
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerDonk
+  name: shipping container
+  description: Cheap steel frames meant to get their products to where they need to be at the least cost. Smells like stale Donk Pockets.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: donk
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerGreen
+  name: shipping container
+  description: Reinforced steel frames meant to survive being thrown around by lazy Cargo Technicians who forged their crane licenses.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: green
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerPurple
+  name: shipping container
+  description: Reinforced steel frames meant to survive being thrown around by lazy Cargo Technicians who forged their crane licenses.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: purple
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerShamblers
+  name: shipping container
+  description: Reinforced steel frames meant to transport Shamblers beverages. Its sticky and smells like grapes and sugar.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: shamblers
+
+- type: entity
+  parent: BaseOutbreakShippingContainer
+  id: ShippingContainerYellow
+  name: shipping container
+  description: Reinforced steel frames meant to survive being thrown around by lazy Cargo Technicians who forged their crane licenses.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Structures/Storage/shipping_container.rsi
+    state: yellow
