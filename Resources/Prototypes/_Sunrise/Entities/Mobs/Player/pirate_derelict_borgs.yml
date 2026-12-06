@@ -76,7 +76,7 @@
     description: ghost-role-information-pirate-description
     rules: ghost-role-information-rules-team-antagonist
     mindRoles:
-    - MindRoleGhostRoleTeamAntagonist
+    - MindRoleGhostRoleTeamAntagonistPirate
     raffle:
       settings: default
     reregister: false

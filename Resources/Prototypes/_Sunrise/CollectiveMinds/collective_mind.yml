@@ -69,3 +69,10 @@
   color: "#d4af37"
   voiceId: necrophos_dota_2
   showAuthor: true
+
+- type: collectiveMind
+  id: Changeling
+  name: collective-mind-changeling
+  keycode: 'г'
+  color: "#ff75a8"
+  voiceId: EvilThalya

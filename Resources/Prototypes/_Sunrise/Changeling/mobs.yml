@@ -1,0 +1,41 @@
+- type: entity
+  parent: MobHeadSlug
+  id: SunriseMobHeadSlug
+  components:
+  - type: NpcFactionMember
+    factions:
+    - Flesh
+  - type: GhostRole
+    prob: 1
+    allowMovement: true
+    allowSpeech: true
+    makeSentient: true
+    name: sunrise-changeling-headslug-ghost-role-name
+    description: sunrise-changeling-headslug-ghost-role-description
+    rules: ghost-role-information-rules-team-antagonist
+    raffle:
+      settings: default
+    mindRoles:
+    - MindRoleChangeling
+  - type: GhostTakeoverAvailable
+
+- type: entity
+  parent: MobHeadSlugElder
+  id: SunriseMobHeadSlugElder
+  components:
+  - type: NpcFactionMember
+    factions:
+    - Flesh
+  - type: GhostRole
+    prob: 1
+    allowMovement: true
+    allowSpeech: true
+    makeSentient: true
+    name: sunrise-changeling-headslug-elder-ghost-role-name
+    description: sunrise-changeling-headslug-elder-ghost-role-description
+    rules: ghost-role-information-rules-team-antagonist
+    raffle:
+      settings: default
+    mindRoles:
+    - MindRoleChangeling
+  - type: GhostTakeoverAvailable

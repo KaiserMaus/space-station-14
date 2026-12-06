@@ -20,7 +20,7 @@
       - Anomaly # Friendly to inner anomaly host
   - type: NpcFactionMember
     factions:
-    - SimpleHostile
+    - Flesh # Sunrise edit - существа аномалии союзны культу плоти.
   - type: Tag
     tags:
     - DoorBumpOpener

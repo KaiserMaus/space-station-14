@@ -58,6 +58,22 @@
     roleType: TSFAligned
 
 - type: entity
+  parent: MindRoleGhostRoleTeamAntagonist
+  id: MindRoleGhostRoleTeamAntagonistPirate
+  name: Ghost Role (Pirate)
+  components:
+  - type: MindRole
+    roleType: SunrisePirate
+
+- type: entity
+  parent: MindRoleGhostRoleTeamAntagonist
+  id: MindRoleGhostRoleTeamAntagonistSoviet
+  name: Ghost Role (Soviet)
+  components:
+  - type: MindRole
+    roleType: SunriseSoviet
+
+- type: entity
   parent: BaseMindRoleAntag
   id: MindRoleSELFAgent
   name: S.E.L.F Agent

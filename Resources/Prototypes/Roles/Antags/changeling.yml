@@ -3,7 +3,7 @@
   name: roles-antag-changeling-name
   antagonist: true
   setPreference: true
-  playTimeTracker: AntagChangeling # Sunrise-Edit
+  playTimeTracker: AntagChangeling # Sunrise edit - сохраняем трекер игрового времени для предпочтения генокрада.
   objective: roles-antag-changeling-objective
   guides: [ Changelings ]
   tags:
@@ -24,6 +24,11 @@
     sound: /Audio/Ambience/Antag/changeling_start.ogg
   components: # When updating components, remember to copy the changes over to MobLing !!!!!
   - type: ChangelingDevour
+  # Sunrise added start - добавляем генокрадам общий разум.
+  - type: CollectiveMind
+    minds:
+    - Changeling
+  # Sunrise added end
   - type: ChangelingIdentity
   - type: ChangelingTransform
   - type: AddMetabolism

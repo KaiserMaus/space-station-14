@@ -5,6 +5,11 @@
   suffix: Non-Antag
   components:
   - type: ChangelingDevour
+  # Sunrise added start - добавляем генокрадам общий разум.
+  - type: CollectiveMind
+    minds:
+    - Changeling
+  # Sunrise added end
   - type: ChangelingIdentity
   - type: ChangelingTransform
   - type: AddMetabolism

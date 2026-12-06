@@ -18,6 +18,9 @@ role-type-free-agent-color = #ffff00
 role-type-familiar-color = #6495ed
 role-type-silicon-color = #6495ed
 role-type-silicon-antagonist-color = #c832e6
+role-type-sunrise-changeling-color = #db7093
+role-type-sunrise-pirate-color = #E9E50E
+role-type-sunrise-soviet-color = #FF0000
 
 # Ideally, subtype names should be short
 role-subtype-traitor = Traitor

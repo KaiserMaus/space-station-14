@@ -1,0 +1,9 @@
+changeling-survive-objective-name = Выжить.
+changeling-survive-objective-description = Мы должны остаться в живых любой ценой.
+changeling-escape-identity-objective-description = Мы должны сбежать, сохранив личность цели, и иметь при себе ID-карту с её именем.
+changeling-escape-department-objective-description = Мы должны сбежать с личностью и ID-картой любого сотрудника этого отдела.
+changeling-kill-objective-description = Этот человек — наша добыча. Мы должны добиться, чтобы он остался мёртв на станции.
+changeling-most-devoured-objective-name = Поглотите больше всех гуманоидов.
+changeling-most-devoured-objective-description = Мы должны поглотить больше уникальных гуманоидов, чем любой другой генокрад.
+changeling-most-identities-objective-name = Извлеките больше всех личностей.
+changeling-most-identities-objective-description = Мы должны извлечь больше уникальных последовательностей ДНК, чем любой другой генокрад, поглощая жертв или иным способом.

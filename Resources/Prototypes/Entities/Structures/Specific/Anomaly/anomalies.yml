@@ -237,6 +237,13 @@
       - MobFleshGolem
       - MobFleshClamp
       - MobFleshLover
+      # Sunrise edit start
+      - MobFleshBall
+      - MobFleshBat
+      - MobFleshHugger
+      - MobFleshWorm
+      - MobSmallFleshWorm
+      # Sunrise edit end
     - settings:
         spawnOnSuperCritical: true
         minAmount: 10
@@ -255,6 +262,14 @@
       - MobFleshGolem
       - MobFleshClamp
       - MobFleshLover
+      # Sunrise edit start
+      - MobFleshBall
+      - MobFleshBat
+      - MobFleshHugger
+      - MobFleshWorm
+      - MobSmallFleshWorm
+      - SunriseMobHeadSlug
+      # Sunrise edit end
     - settings:
         spawnOnSuperCritical: true
         minAmount: 5
@@ -271,6 +286,15 @@
       - MobFleshGolem
       - MobFleshClamp
       - MobFleshLover
+      # Sunrise edit start
+      - MobFleshBall
+      - MobFleshBat
+      - MobFleshHugger
+      - MobFleshWorm
+      - MobSmallFleshWorm
+      - SunriseMobHeadSlug
+      - SunriseMobHeadSlugElder
+      # Sunrise edit end
       - FleshKudzu
 
 - type: entity

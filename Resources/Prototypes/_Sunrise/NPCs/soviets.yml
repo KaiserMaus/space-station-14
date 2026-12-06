@@ -169,6 +169,8 @@
     rules: ghost-role-information-rules-expedition-soviet-antagonist
     raffle:
       settings: short
+    mindRoles:
+    - MindRoleGhostRoleTeamAntagonistSoviet
   - type: GhostTakeoverAvailable
   - type: GhostOnMove
     mustBeDead: true

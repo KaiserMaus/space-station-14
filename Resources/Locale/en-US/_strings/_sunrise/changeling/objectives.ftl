@@ -1,0 +1,9 @@
+changeling-survive-objective-name = Survive.
+changeling-survive-objective-description = We must stay alive at all costs.
+changeling-escape-identity-objective-description = We must escape with the target person's identity and wear an ID card with their name on it.
+changeling-escape-department-objective-description = We must escape with the identity and ID card of any member of this department.
+changeling-kill-objective-description = This person is our prey. We must ensure they stay dead on the station.
+changeling-most-devoured-objective-name = Devour the most humanoids.
+changeling-most-devoured-objective-description = We must devour more unique humanoids than any other changeling.
+changeling-most-identities-objective-name = Extract the most identities.
+changeling-most-identities-objective-description = We must extract more unique DNA sequences than any other changeling, by devouring or otherwise.
