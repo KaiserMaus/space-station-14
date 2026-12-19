@@ -27,7 +27,6 @@
     tags:
     - ShellShotgun
     - ShellShotgunLight
-    - ShotgunSlug # sunrise-add
   - type: Sprite
     layers:
       - state: base
@@ -38,7 +37,7 @@
   - type: CartridgeAmmo
     soundEject:
       collection: ShellEject
-    proto: PelletShotgunBeanbagTrace
+    proto: PelletShotgunBeanbag
 
 - type: entity
   id: ShellShotgunSlug
@@ -55,13 +54,7 @@
   - type: CartridgeAmmo
     soundEject:
       collection: ShellEject
-    proto: PelletShotgunSlugTrace
-    # sunrise-start
-  - type: Tag
-    tags:
-    - ShotgunSlug
-    - ShellShotgun
-    # sunrise-end
+    proto: PelletShotgunSlug
 
 - type: entity
   id: ShellShotgunFlare
@@ -72,7 +65,6 @@
     tags:
     - ShellShotgun
     - ShellShotgunLight
-    - ShotgunSlug # sunrise-add
   - type: Sprite
     layers:
       - state: base
@@ -101,7 +93,7 @@
   - type: CartridgeAmmo
     soundEject:
       collection: ShellEject
-    proto: PelletShotgunSpreadTrace
+    proto: PelletShotgunTraceSpread # Sunrise edit
 
 - type: entity
   id: ShellShotgunIncendiary
@@ -134,7 +126,7 @@
   - type: CartridgeAmmo
     soundEject:
       collection: ShellEject
-    proto: PelletShotgunPracticeSpreadTrace
+    proto: PelletShotgunPracticeSpread
 
 - type: entity
   parent: [ SolutionAmmo, SolutionToolVeryTiny, BaseShellShotgun, BaseSecurityContraband ]
@@ -187,7 +179,7 @@
 #   - type: CartridgeAmmo
 #     soundEject:
 #       collection: ShellEject
-#     proto: PelletShotgunImprovisedSpreadTrace
+#     proto: PelletShotgunTraceImprovisedSpread
 
 - type: entity
   id: ShellShotgunUranium
@@ -205,4 +197,4 @@
   - type: CartridgeAmmo
     soundEject:
       collection: ShellEject
-    proto: PelletShotgunUraniumSpreadTrace
+    proto: PelletShotgunTraceUraniumSpread # Sunrise edit

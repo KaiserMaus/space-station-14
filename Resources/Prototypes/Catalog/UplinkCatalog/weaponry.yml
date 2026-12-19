@@ -39,13 +39,13 @@
     Telecrystal: 1
   categories:
   - UplinkWeaponry
-  #Sunrise-start
+  # Sunrise added start - исключаем оружие из аплинка штурмовых оперативников
   conditions:
   - !type:StoreWhitelistCondition
     blacklist:
       tags:
       - AssaultOpsUplink
-  #Sunrise-end
+  # Sunrise added end
 
 - type: listing
   id: UplinkEsword
@@ -132,7 +132,7 @@
 #   name: uplink-experimental-eshield-name
 #   description: uplink-experimental-eshield-desc
 #   icon: { sprite: /Textures/Objects/Weapons/Melee/e_shield.rsi, state: eshield-on }
-#   productEntity: EnergyShieldBiocode
+#   productEntity: EnergyShield
 #   discountCategory: veryRareDiscounts
 #   discountDownTo:
 #     Telecrystal: 4
@@ -153,7 +153,7 @@
   name: uplink-rigged-boxing-gloves-name
   description: uplink-rigged-boxing-gloves-desc
   icon: { sprite: Clothing/Hands/Gloves/Boxing/boxingblue.rsi, state: icon }
-  productEntity: ClothingHandsGlovesBoxingRiggedBlue # TODO Replace this with the random spawner when it's not bugged
+  productEntity: BoxBoxingGlovesRigged # Sunrise-Edit
   discountCategory: veryRareDiscounts
   discountDownTo:
     Telecrystal: 8
@@ -181,7 +181,6 @@
     blacklist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink
   # Sunrise-end
 
 - type: listing
@@ -216,7 +215,6 @@
     blacklist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Add
       - AssaultOpsUplink # Sunrise-Add
 
 - type: listing
@@ -237,7 +235,6 @@
     whitelist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Add
 
 - type: listing
   id: UplinkBulldog
@@ -257,7 +254,6 @@
     blacklist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Add
 
 - type: listing
   id: UplinkBulldogBundle
@@ -277,7 +273,6 @@
     whitelist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Add
 
 - type: listing
   id: UplinkEstocBundle
@@ -297,7 +292,6 @@
     whitelist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Add
 
 - type: listing
   id: UplinkGrenadeLauncher
@@ -314,7 +308,6 @@
     blacklist:
       tags:
       - NukeOpsUplink
-      - LoneOpsUplink # Sunrise-Edit
       - AssaultOpsUplink # Sunrise-Edit
 
 # Sunrise edit start - листинг заменён вариантом для China Lake в каталоге Sunrise
