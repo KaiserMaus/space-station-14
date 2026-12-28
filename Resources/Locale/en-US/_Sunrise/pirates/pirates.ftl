@@ -49,3 +49,10 @@ pirate-bounty-item-gold = gold ingot
 pirate-bounty-item-plasma-canister = plasma canister
 pirate-bounty-item-hydro-tray = hydroponics tray
 pirate-bounty-item-enforcer = Enforcer shotgun
+
+ent-PirateShipyardComputerCircuitboard = { pirate-shipyard-computer-board-name }
+    .desc = { pirate-shipyard-computer-board-description }
+
+pirate-shipyard-computer-board-description = A printed circuit board for a pirate shipyard console.
+
+pirate-shipyard-computer-board-name = Pirate shipyard computer board

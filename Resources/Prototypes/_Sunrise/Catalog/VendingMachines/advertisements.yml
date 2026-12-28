@@ -1,4 +1,4 @@
-﻿- type: localizedDataset
+- type: localizedDataset
   id: BarberAds
   values:
     prefix: advertisement-barber-
@@ -57,12 +57,6 @@
   values:
     prefix: advertisement-soviethumanoid-veteran-
     count: 24
-
-- type: localizedDataset
-  id: PirateUplinkChatter
-  values:
-    prefix: advertisement-pirate-uplink-
-    count: 40
 
 - type: localizedDataset
   id: NarSieAds

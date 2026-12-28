@@ -71,6 +71,8 @@
   - type: UseDelay
     delay: 1
   - type: BatteryAmmoProvider
+    # TODO: PirateContentSync — переключить боеприпас после принятия Heavy Shotgun.
+    # proto: ShellShotgunBirdshotHeavy
     proto: CannonBallGrapeshotMini
     fireCost: 25
   - type: Battery

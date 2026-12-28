@@ -1236,12 +1236,6 @@
     # Items
     - id: MagazineChainGun
       orGroup: AmmoMGPool
-    - id: MagazineChainGun100
-      orGroup: AmmoMGPool
-    - id: MagazineChainGun200
-      orGroup: AmmoMGPool
-    - id: MagazineChainGun250
-      orGroup: AmmoMGPool
     - id: LootSpawnerMaterialsSurplus
       prob: 0.9
       amount: 8
@@ -2391,8 +2385,6 @@
       prob: 0.5
     - id: KolobokHarness
       prob: 0.5
-    - id: CratePirateSurplusBundle
-      prob: 0.25
     # Weapon
     - id: WeaponMechCombatMaxim
       prob: 0.33

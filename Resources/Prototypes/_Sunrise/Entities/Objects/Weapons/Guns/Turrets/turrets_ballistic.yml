@@ -94,6 +94,17 @@
   - type: BallisticAmmoProvider
     proto: CartridgePistolImprovisedMech
     capacity: 142
+  # TODO: PirateContentSync — вернуть после переноса Second-hands.
+  # - type: RandomAmmo
+    # entries:
+    # - proto: CartridgePistolImprovisedMech
+      # weight: 4
+    # - proto: CartridgeHeavyRifleRFMJMech
+      # weight: 2
+    # - proto: ShellShotgunMechIncendiary
+      # weight: 1
+    # - proto: ShellShotgunMech
+      # weight: 1
   - type: Construction
     deconstructionTarget: null
     graph: WeaponTurretSyndicateDisposable
@@ -901,10 +912,6 @@
       - id: CartridgeMinigun
         prob: 0.25
       - id: CartridgeMinigun
-        prob: 0.25
-      - id: MagazineChainGun200
-        prob: 0.25
-      - id: MagazineChainGun100
         prob: 0.25
       - !type:GroupSelector
         prob: 0.15

@@ -52,6 +52,7 @@ ent-BorgModulePirateUtility = пиратский утилитарный моду
     .desc = Модуль со сканером масс, пиратским джетпаком, сумкой для материалов и кованым омнитулом.
 ent-WeaponBorgPirateMusket = кибернетический пиратский мушкет
     .desc = Самозарядный пиратский мушкет, переделанный для использования киборгом.
+
 ent-BorgModuleRobotics = модуль самопроизводства
     .desc = { ent-BaseBorgModule.desc }
 ent-BorgModulePaperwork = офисный модуль киборга

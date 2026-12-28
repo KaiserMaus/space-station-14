@@ -1,0 +1,92 @@
+# TODO: PirateContentSync — удалить заглушки по мере переноса полноценных прототипов из отдельных PR.
+# Заглушки сохраняют ссылки на картах и исчезают через секунду после инициализации.
+
+# TODO: PirateContentSync — заменить после переноса пиратского сифона.
+- type: entity
+  id: SunriseResearchDataSiphonBeacon
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+# TODO: PirateContentSync — заменить после переноса сервера управления огнём.
+- type: entity
+  id: SunriseGunneryServer
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+# TODO: PirateContentSync — заменить после переноса Second-hands.
+- type: entity
+  id: MagazineBauer127Worn
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+# TODO: PirateContentSync — заменить латунные конструкции после переноса их прототипов.
+- type: entity
+  id: SunriseClockworkGrille
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: SunriseClockworkGrilleBroken
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: SunriseReplicaDirectionalWindow
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: SunriseReplicaWindow
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+# TODO: PirateContentSync — заменить баррикады после принятия их отдельного PR.
+- type: entity
+  id: BarricadeSandbags
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: BarricadeSteelSand
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: BarricadeWood
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+# TODO: PirateContentSync — заменить ящик и шкаф после принятия Heavy Shotgun.
+- type: entity
+  id: BoxShotgunHeavy
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+
+- type: entity
+  id: SunriseShotGunCabinetHeavyDoubleBarreledFilled
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1

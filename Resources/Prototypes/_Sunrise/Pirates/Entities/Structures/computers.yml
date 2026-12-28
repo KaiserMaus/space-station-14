@@ -14,6 +14,8 @@
 
 - type: entity
   id: ComputerCargoOrdersPirate
+  # TODO: PirateContentSync — восстановить исходного родителя после переноса его зависимостей.
+  # parent: [BaseRustGoldComputer, ComputerCargoOrders]
   parent: BaseRustGoldComputer
   components:
   - type: Sprite
@@ -24,11 +26,15 @@
     - map: ["computerLayerKeyboard"]
       state: null
     - map: ["computerLayerScreen"]
-      state: requestpirate
+      state: pirate
     - map: ["computerLayerKeys"]
       state: generic_keys
     - map: ["enum.WiresVisualLayers.MaintenancePanel"]
       state: generic_panel_open
+  # TODO: PirateContentSync — вернуть после переноса пиратских счетов и рынков.
+  # - type: CargoOrderConsole
+    # account: Pirates
+    # allowedGroups: [ pirateMarket, pirateMarketPirate, pirateMarketFreelance, pirateMarketBaron ]
   - type: ActiveRadio
     channels:
     - Pirate
@@ -71,6 +77,8 @@
 
 - type: entity
   id: ComputerPirateShipyard
+  # TODO: PirateContentSync — восстановить исходного родителя после переноса его зависимостей.
+  # parent: [BaseRustGoldComputer, BaseComputerShipyard]
   parent: BaseRustGoldComputer
   components:
   - type: Sprite
@@ -89,6 +97,16 @@
       state: generic_panel_open
   - type: AccessReader
     access: [["Pirate"]]
+  # TODO: PirateContentSync — вернуть после переноса CORE верфи и настройки валюты.
+  # - type: ShipyardConsole
+    # account: Cargo
+    # vesselGroup: pirate
+    # currencyStackType: Doubloon
+    # currencyPriceMultiplier: 1.0
+    # sellRate: 0.8
+    # announcementChannel: Freelance
+  - type: Computer
+    board: PirateShipyardComputerCircuitboard
 
 - type: entity
   id: ComputerPirateBounty
@@ -102,7 +120,7 @@
     - map: ["computerLayerKeyboard"]
       state: null
     - map: ["computerLayerScreen"]
-      state: bountypirate
+      state: requestpirate
     - map: ["computerLayerKeys"]
       state: tech_key
     - map: ["enum.WiresVisualLayers.MaintenancePanel"]
@@ -115,3 +133,47 @@
     color: "#b89f25"
   - type: AccessReader
     access: [["Pirate"]]
+
+- type: entity
+  id: SunriseComputerGunneryPirate
+  parent: [BaseRustGoldComputer, ComputerGunnery]
+  suffix: Pirate, 500m
+  components:
+  - type: Sprite
+    sprite: _Sunrise/Structures/Machines/computers.rsi
+    layers:
+    - map: ["computerLayerBody"]
+      state: goldrustcomputer
+    - map: ["computerLayerKeyboard"]
+      state: null
+    - map: ["computerLayerScreen"]
+      state: eris_control
+    - map: ["computerLayerKeys"]
+      state: generic_keys
+    - map: ["enum.WiresVisualLayers.MaintenancePanel"]
+      state: generic_panel_open
+
+  - type: Wires
+    boardName: wires-board-name-computer
+    layoutId: ComputerAi
+
+- type: entity
+  id: SunriseComputerGunneryPirate1000
+  parent: SunriseComputerGunneryPirate
+  suffix: Pirate, 1000m
+  components:
+  - type: RadarConsole
+    maxRange: 1024
+  - type: GunneryConsole
+    maxRange: 1024
+
+- type: entity
+  id: SunriseComputerGunneryPirate2000
+  parent: SunriseComputerGunneryPirate
+  suffix: Pirate, 2000m
+  components:
+  - type: RadarConsole
+    maxRange: 2048
+  - type: GunneryConsole
+    maxRange: 2048
+  - type: BlockedTool

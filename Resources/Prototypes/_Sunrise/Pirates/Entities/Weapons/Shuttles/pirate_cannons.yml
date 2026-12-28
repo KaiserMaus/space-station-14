@@ -40,6 +40,19 @@
   - type: HTN
     rootTask:
       task: TurretCompound
+  # TODO: PirateContentSync — заменить временную задачу TurretCompound после переноса ПВО.
+  # - type: HTN
+    # rootTask:
+      # task: SunriseBallisticPDTurretCompound
+    # blackboard:
+      # RotateSpeed: !type:Single
+        # 15
+      # RangedRange: !type:Single
+        # 30
+      # VisionRadius: !type:Single
+        # 30
+      # AggroVisionRadius: !type:Single
+        # 30
 
 - type: entity
   parent: ShuttleGunLightRiflePirateBase
@@ -68,8 +81,45 @@
 
 - type: entity
   parent: ShuttleGunLightRiflePirateBase
+  id: ShuttleGunLightRiflePirate
+  # TODO: PirateContentSync — вернуть после переноса Second-hands.
+  # components:
+  # - type: RandomAmmo
+    # entries:
+    # - proto: BulletLightRifleTraceImprovised
+      # weight: 1
+    # - proto: BulletLightRifleTraceSP
+      # weight: 1
+    # - proto: BulletLightRifleTraceFMJ
+      # weight: 1
+    # - proto: BulletLightRifleTraceAP
+      # weight: 1
+    # - proto: BulletLightRifleIncendiary
+      # weight: 1
+    # - proto: BulletLightRifleTraceUranium
+      # weight: 1
+
+- type: entity
+  parent: ShuttleGunLightRiflePirate
   id: ShuttleGunPirateCoveTurret
   components:
+  # TODO: PirateContentSync — вернуть после переноса Second-hands.
+  # - type: RandomAmmo
+    # entries:
+    # - proto: BulletRifleTraceImprovised
+      # weight: 1
+    # - proto: BulletRifleTraceHeavyPractice
+      # weight: 1
+    # - proto: BulletRifleTraceHeavySP
+      # weight: 1
+    # - proto: BulletRifleTraceHeavyFMJ
+      # weight: 1
+    # - proto: BulletRifleTraceHeavyAP
+      # weight: 1
+    # - proto: SunriseBulletRifleHeavyIncendiary
+      # weight: 1
+    # - proto: BulletRifleTraceHeavyUranium
+      # weight: 1
   - type: Anchorable
     flags:
     - Anchorable

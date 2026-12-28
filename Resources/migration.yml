@@ -1354,6 +1354,39 @@ SyndieBreachingHammer: null
 SecBreachingHammer: null
 WeaponEnergyShotgun: SpawnPointWardenWeapon
 CargoTelepad: SunriseCargoTelepadInactive # TODO: Убрать 18.05.2027
+ComputerPirateExchanger: null
+ComputerPirateExchangerExpedition: null
+ComputerPirateExchangerFlatpack: null
+ComputerPirateExchangerWallmount: null
+ComputerPirateExchangerWallmountExpedition: null
+ComputerPirateUplink: null
+ComputerPirateUplinkExpedition: null
+ComputerPirateUplinkFlatpack: null
+CratePirateHandcannon: null
+CratePirateMagazineBatteryLr60: null
+CratePirateMagazineChainGunImprovised: null
+CratePirateMagazineDragunovSP: CratePirateMagazineDragunov
+CratePirateMagazineLightRifleBeltBoxAP: null
+CratePirateMagazineLightRifleBeltBoxIncendiary: null
+CratePirateMagazineLightRifleBeltBoxPractice: null
+CratePirateMagazineLightRifleBeltBoxUranium: null
+CratePirateMechBlyashankaBundle: SunriseCrateBlyashankaAssemblyDebug
+CratePirateMechKolobokBundle: SunriseCrateKolobokAssemblyDebug
+CratePirateSuperSurplusBundle: null
+CratePirateSurplusBundle: null
+MagazineCannonBallGrapeshotMini: null
+MagazineChainGun100: MagazineChainGun
+MagazineChainGun200: MagazineChainGun
+MagazineChainGun250: MagazineChainGun
+MagazineChainGunImprovised: MagazineChainGun
+MagazineChainGunLooseAmmoSpawner: MagazineChainGun
+MagazineChainGunRandomSpawner: MagazineChainGun
+PirateUplink: null
+PirateUplinkDebug: null
+SunriseCratePirateCharon280mmSubnuclear: null
+SunriseCratePirateDravon75mmAmmo: null
+SunriseWeaponRifleRomulan: null
+WeaponMechCombatPirateGrapeshotMini: null
 # region Sunrise-End
 
 # 2026-07-16

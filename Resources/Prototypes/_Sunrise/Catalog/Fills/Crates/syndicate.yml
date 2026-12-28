@@ -25,32 +25,6 @@
     - NukeOpsUplink
 
 - type: entity
-  id: CratePirateSurplusBundle
-  parent: [ CratePirateChestSecure, StorePresetPirateUplink, BaseSyndicateContraband ]
-  name: pirate chest
-  description: Contains 50 doubloon worth of completely random pirate items.
-  suffix: Pirate
-  components:
-  - type: SurplusBundle
-    totalPrice: 50
-  - type: Tag
-    tags:
-    - PirateUplink
-
-- type: entity
-  id: CratePirateSuperSurplusBundle
-  parent: [ CratePirateChestSecure, StorePresetPirateUplink, BaseSyndicateContraband ]
-  name: pirate super chest
-  description: Contains 125 doubloon worth of completely random pirate items.
-  suffix: Pirate
-  components:
-  - type: SurplusBundle
-    totalPrice: 125
-  - type: Tag
-    tags:
-    - PirateUplink
-
-- type: entity
   id: CrateCybersunDarkGygaxBundle
   suffix: Filled
   parent: CrateSyndicate
@@ -136,34 +110,6 @@
       entity_storage: !type:AllSelector
         children:
         - id: MechBigYarrkeBattery
-        - id: ToolboxSyndicateFilledRepair
-
-- type: entity
-  id: CratePirateMechKolobokBundle
-  suffix: Filled
-  parent: CrateLivestock
-  name: USSP heavy mech crate
-  description: Contains a fully equipped heavy USSP mech and a repair kit.
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      entity_storage: !type:AllSelector
-        children:
-        - id: MechKolobokFilled
-        - id: ToolboxSyndicateFilledRepair
-
-- type: entity
-  id: CratePirateMechBlyashankaBundle
-  suffix: Filled
-  parent: CrateLivestock
-  name: USSP medium mech crate
-  description: Contains a fully equipped medium USSP mech and a repair kit.
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      entity_storage: !type:AllSelector
-        children:
-        - id: SunriseMechBlyashankaFilled
         - id: ToolboxSyndicateFilledRepair
 
 - type: entity

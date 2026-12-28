@@ -52,6 +52,7 @@ ent-BorgModulePirateUtility = pirate utility cyborg module
     .desc = A module with a mass scanner, pirate jetpack, material bag, and forged omnitool.
 ent-WeaponBorgPirateMusket = cyborg pirate musket
     .desc = A self-loading pirate musket modified for cyborg use.
+
 ent-BorgModuleRobotics = self-production module
     .desc = { ent-BaseBorgModule.desc }
 ent-BorgModulePaperwork = cyborg office module

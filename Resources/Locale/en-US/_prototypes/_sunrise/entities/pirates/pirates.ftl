@@ -1,11 +1,14 @@
 ent-ComputerCargoOrdersPirate = pirate cargo computer
     .desc = Used by pirates to purchase new booty.
+
 ent-ComputerPalletConsolePirate = pirate sale computer
     .desc = Used to sell goods loaded onto cargo pallets.
 ent-ComputerPirateShipyard = pirate shipyard console
     .desc = Used to purchase and sell the shuttle linked to this console.
+
 ent-ComputerPirateBounty = pirate bounty computer
     .desc = Used to manage pirate contracts and unlock black market stock.
+
 ent-FaxMachinePirate = pirate long-range fax machine
 ent-ChemicalBarrelVodka = vodka barrel
     .desc = A chemical barrel filled with vodka and vodkizine.
@@ -60,19 +63,15 @@ ent-VendingMachineBoozeSyndicatePirate = hacked Bruise-O-Mat
     .desc = { ent-VendingMachineBoozeSyndicate.desc }
 ent-SunriseWeaponRevolverPirateJammer = pirate jammer revolver
     .desc = A battered revolver with an improvised radio jammer built into the grip. It blocks nearby radio traffic while active, but leaves the Freelance channel untouched.
-ent-SunriseWeaponRifleRomulan = romulan
-    .desc = Yarrr, a retrofitted Lecter befitting of a pirate! Makes lots of dakka. Uses .20 rifle ammunition.
+
 ent-WeaponMechCombatChaingunImprovised = improvised mounted chaingun
     .suffix = Mech Weapon, Gun, Combat, Improvised
     .desc = A mech-mounted chaingun modified to fire improvised rifle ammunition.
 ent-ShuttleGunPirateCoveTurret = light ballistic turret
     .desc = A compact light ballistic turret firing armor-piercing light rifle ammunition. It recharges from the cove's power grid.
+
 ent-ShuttleGunPirateBombard = pirate ship bombard
     .desc = A compact cannon that fires cannonballs.
-ent-ComputerPirateUplinkFlatpack = black market console flatpack
-    .desc = A flatpack used to construct a black market console.
-ent-ComputerPirateExchangerFlatpack = black market exchanger flatpack
-    .desc = A flatpack used to construct a black market exchanger.
 ent-ShuttleGunLightRifleImprovisedFlatpack = light ballistic turret flatpack (improvised)
     .desc = A flatpack used to construct a light ballistic turret with improvised ammunition.
 ent-ShuttleGunLightRifleSPFlatpack = light ballistic turret flatpack (SP)
@@ -83,6 +82,9 @@ ent-ShuttleGunLightRifleAPFlatpack = light ballistic turret flatpack (AP)
     .desc = A flatpack used to construct a light ballistic turret with armor-piercing ammunition.
 ent-ShuttleGunLightRifleBase = light ballistic turret
     .desc = A compact stationary turret that fires light rifle ammunition and recharges from the ship's power grid.
+ent-ShuttleGunLightRiflePirate = bal-762 bastard
+    .desc = A compact light ballistic turret that fires a random mix of improvised, standard, full metal jacket, and armor-piercing light rifle ammunition. It recharges from the ship's power grid.
+
 ent-ShuttleGunLightRifleImprovised = bal-762 bastard
     .desc = A compact light ballistic turret firing improvised light rifle ammunition. It recharges from the ship's power grid.
 ent-ShuttleGunLightRifleSP = bal-762-sp bastard

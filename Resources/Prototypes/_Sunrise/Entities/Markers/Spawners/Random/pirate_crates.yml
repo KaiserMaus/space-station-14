@@ -46,12 +46,10 @@
     - CratePirateGasMask
     - CratePirateGrapplingGun
     - CratePirateGunpowderCharge
-    - CratePirateHandcannon
     - CratePirateIK30
     - CratePirateImprovisedExplosives
     - CratePirateJetpack
     - CratePirateKidnap
-    - CratePirateMagazineBatteryLr60
     - CratePirateMagazineBoxAntiMateriel
     - CratePirateMagazineBoxAntiMaterielAP
     - CratePirateMagazineBoxAntiMaterielFrag
@@ -67,13 +65,9 @@
     - CratePirateMagazineBoxRifleMixed
     - CratePirateMagazineCannonBallMini
     - CratePirateMagazineChainGun
-    - CratePirateMagazineChainGunImprovised
-    - CratePirateMagazineDragunovSP
-    - CratePirateMagazineLightRifleBeltBoxAP
-    - CratePirateMagazineLightRifleBeltBoxIncendiary
+    - CratePirateMagazineDragunov
     - CratePirateMagazineLightRifleBeltBoxMixed
-    - CratePirateMagazineLightRifleBeltBoxPractice
-    - CratePirateMagazineLightRifleBeltBoxUranium
+    - CratePirateMagazineLightRifleBeltBoxMixedAdvance
     - CratePirateMagazinePistol40AP
     - CratePirateMagazinePistol40Mixed
     - CratePirateMagazinePistolHighCapacityAP
@@ -90,8 +84,8 @@
     - CratePirateMagnumAmmo
     - CratePirateMakeshiftLaser
     - CratePirateMassScanner
-    - CratePirateMechBlyashankaBundle
-    - CratePirateMechKolobokBundle
+    - SunriseCrateBlyashankaAssemblyDebug
+    - SunriseCrateKolobokAssemblyDebug
     - CratePirateMechGunBundle
     - CratePirateMechYarrkeBundle
     - CratePirateMercenaryWebvest
@@ -114,14 +108,10 @@
     - CratePirateSovietArmorVest
     - CratePirateSpeedLoaderMagnumAP
     - CratePirateSubMachineGunAmmo
-    - CratePirateSuperSurplusBundle
-    - CratePirateSurplusBundle
     - CratePirateSwashbucklerHardsuit
     - CratePirateWebvest
     - SunriseCratePirateAK57090mmAmmo
     - SunriseCratePirateCharon280mmSlug
-    - SunriseCratePirateCharon280mmSubnuclear
-    - SunriseCratePirateDravon75mmAmmo
     - SunriseCratePirateLeviathan240mmCluster
     - SunriseCratePirateLeviathan240mmHE
     - SunriseCratePirateLeviathan240mmNuke
