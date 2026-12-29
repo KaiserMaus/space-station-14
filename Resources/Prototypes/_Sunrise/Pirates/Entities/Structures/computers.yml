@@ -102,7 +102,7 @@
     - map: ["computerLayerKeyboard"]
       state: null
     - map: ["computerLayerScreen"]
-      state: bountypirate
+      state: requestpirate
     - map: ["computerLayerKeys"]
       state: tech_key
     - map: ["enum.WiresVisualLayers.MaintenancePanel"]
